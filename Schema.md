@@ -31,3 +31,7 @@ _Events_
 |location_id   |integer   |not null   |
 |spaces   |integer   |not null   |
 |   |   |   |
+
+
+https://github.com/TeaWithStrangers/tws-on-rails/blob/master/db/schema.rb
+For Reference
