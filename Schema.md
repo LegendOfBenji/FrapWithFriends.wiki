@@ -19,12 +19,13 @@ _Locations_
 |---|---|---|
 |id   |integer   |not null, primary key   |
 |user_id   |integer   |allow null   |
-|name   |string   |not null   |
-|lat    |float    |allow null | (to change once google API is implemented)
-|lng    |float    |allow null | (to change once google API is implemented)
+|name   |string   |not null, indexed, unique   |
+|lat    |float    |allow null | 
+|lng    |float    |allow null | 
 |created_at   |datetime   |not null   |
 |update_at    |datetime   |not null   |
 
+_lat & long to be changed to not null once google API is implemented_
 
 _Events_
 
