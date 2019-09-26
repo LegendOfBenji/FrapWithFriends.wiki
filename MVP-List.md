@@ -9,9 +9,10 @@
    * BONUS: make the login functionality a react modal instead
 
 # 3. Select a Location - Bonus implementation: Google Maps API (10/04/2019, 2 days)
-   * Users should be able to select a location
+   * Users should be able to select a location based off the google API
    * Users will be able to see who is hosting an event based off of that location
    * Users will be able to either join an event or host an event at that location
+
 
 # 4. Frap time (Joining an event) (10/06/2019, 2 days)
    * Users can join/cancel joining a hosted event
