@@ -8,7 +8,7 @@
    * Users have limited functionality when logged in as a guest (cannot join an event/look at their history)
    * BONUS: make the login functionality a react modal instead
 
-# 3. Select a Location - Bonus implementation: Google Maps API (10/04/2019, 2 days)
+# 3. Select a Location using google API
    * Users should be able to select a location based off the google API
    * Users will be able to see who is hosting an event based off of that location
    * Users will be able to either join an event or host an event at that location
