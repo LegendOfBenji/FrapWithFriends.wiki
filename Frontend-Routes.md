@@ -11,16 +11,16 @@
   * SessionForm
 
 * /users/:userId
-    *ProfileComponent
+    * ProfileComponent
  
 * /locations
-   */locations/all
-   *LocationList
+   * /locations/all
+   * LocationList
 
 * /events
-   */events/new
+   * /events/new
     EventForm
-   */events/:eventId
+   * /events/:eventId
     EventShow
       
      (Will think of how to properly implement locations after going through google but the naive implementation is to allow users to pick a spot based off of a city first and then be able to pick events shown on google maps)
