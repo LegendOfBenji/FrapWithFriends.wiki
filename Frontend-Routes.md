@@ -16,6 +16,8 @@
 * /locations
    * /locations/all
    * LocationList
+   * /locations/:locationId
+   * LocationShow
 
 * /events
    * /events/new
