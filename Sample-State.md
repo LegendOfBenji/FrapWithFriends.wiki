@@ -5,14 +5,14 @@ entities: {
      23: {
         id: 23,
         username: "black_canary",
-        location: (some coordinate),
+        location_id: 3,
         hosted_events: [1, 11],
         joined_events: [3]
      }
      34: {
         id: 34,
         username: "totoro",
-        location: (another coordinate),
+        location_id, 5,
         hosted_events: [],
         joined_events: [2, 4, 6]
      },
@@ -29,12 +29,12 @@ entities: {
   },
    events: {
       12: {
-        location: (coordinates),
+        location_id: 5,
         title: "Gathering for the rich and famous",
         body: "Don't come if your name is Gatsby",
        },
       7: {
-        location: (coordinates),
+        location-id: 2,
         title: "Welcome one and all",
         body: "Looking for frappe enthusiasts to join us and our way of life"
        }
