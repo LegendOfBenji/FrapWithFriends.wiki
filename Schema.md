@@ -9,7 +9,6 @@ username |	string |	not null, indexed, unique
 email |	string |	not null, indexed, unique
 password_digest |	string |	not null
 session_token |	string |	not null, indexed, unique
-event_id   | integer    |   not null
 created_at |	datetime |	not null
 updated_at |	datetime |	not null
 
@@ -32,11 +31,18 @@ _Events_
 |Column Name   	|Data Type     	| Details   	|
 |---|---|---|
 |id   |integer   |not null, primary key   |
-|user_id   |integer   |allow null   |
 |location_id   |integer   |not null   |
 |spaces   |integer   |not null   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
+
+_attendees_
+
+|Column Name   	|Data Type     	| Details   	|
+|---|---|---|
+|id   |integer   |not null, primary key   |
+|user_id|integer|not null, indexed|
+|event_id|integer|not null, indexed|
 
 https://github.com/TeaWithStrangers/tws-on-rails/blob/master/db/schema.rb
 For Reference
