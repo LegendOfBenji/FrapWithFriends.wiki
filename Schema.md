@@ -17,7 +17,6 @@ _Locations_
 |Column Name   	|Data Type     	| Details   	|
 |---|---|---|
 |id   |integer   |not null, primary key   |
-|user_id   |integer   |allow null   |
 |name   |string   |not null, indexed, unique   |
 |lat    |float    |allow null | 
 |lng    |float    |allow null | 
