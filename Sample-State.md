@@ -30,11 +30,13 @@ entities: {
    events: {
       12: {
         location_id: 5,
+        attendees: [4, 6],        
         title: "Gathering for the rich and famous",
-        body: "Don't come if your name is Gatsby",
+        body: "Don't come if your name is Gatsby"
        },
       7: {
-        location-id: 2,
+        location_id: 2,
+        attendees: [1, 2, 4]
         title: "Welcome one and all",
         body: "Looking for frappe enthusiasts to join us and our way of life"
        }
