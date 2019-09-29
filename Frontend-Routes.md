@@ -1,6 +1,7 @@
 * Root
   * App
    * NavBar
+   * Body
    * Footer
 
 * /
