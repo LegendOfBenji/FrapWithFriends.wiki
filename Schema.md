@@ -32,6 +32,7 @@ _Events_
 |id   |integer   |not null, primary key   |
 |location_id   |integer   |not null   |
 |openings   |integer   |not null   |
+|host_id | integer | not null |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
 
