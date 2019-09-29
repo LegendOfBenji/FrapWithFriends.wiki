@@ -22,6 +22,8 @@
 * /events
    * /events/new
     EventForm
+   * /events/
+    EventIndex
    * /events/:eventId
     EventShow
       
