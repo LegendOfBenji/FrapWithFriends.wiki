@@ -33,7 +33,6 @@ _Events_
 |body |string    |not null |
 |location_id   |integer   |not null   |
 |openings   |integer   |not null   |
-|host_id | integer | not null |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
 
