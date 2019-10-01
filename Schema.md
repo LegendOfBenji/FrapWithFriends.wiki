@@ -9,7 +9,6 @@ username |	string |	not null, indexed, unique
 email |	string |	not null, indexed, unique
 password_digest |	string |	not null
 session_token |	string |	not null, indexed, unique
-event_id   |  integer  | allow null |
 created_at |	datetime |	not null
 updated_at |	datetime |	not null
 
@@ -18,7 +17,6 @@ _Locations_
 |Column Name   	|Data Type     	| Details   	|
 |---|---|---|
 |id   |integer   |not null, primary key   |
-|name   |string   |not null, indexed, unique   |
 |lat    |float    |allow null | 
 |lng    |float    |allow null | 
 |created_at   |datetime   |not null   |
@@ -31,6 +29,8 @@ _Events_
 |Column Name   	|Data Type     	| Details   	|
 |---|---|---|
 |id   |integer   |not null, primary key   |
+|name |string    |not null |
+|body |string    |not null |
 |location_id   |integer   |not null   |
 |openings   |integer   |not null   |
 |host_id | integer | not null |
