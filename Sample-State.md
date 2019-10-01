@@ -19,12 +19,10 @@ entities: {
   },
    locations: {
       4: {
-       name: "New York",
        lat: 34.1238919,
        lng: -120.123980
      },
       6: {
-       name: "San Francisco",
        lat: 14.124108,
        lng: 123.123
      }
