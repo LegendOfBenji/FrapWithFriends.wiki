@@ -5,14 +5,14 @@ entities: {
      23: {
         id: 23,
         username: "black_canary",
-        location_id: 3,
+        event_ids: 3, 6, 7,
         hosted_events: [1, 11],
         joined_events: [3]
      }
      34: {
         id: 34,
         username: "totoro",
-        location_id, 5,
+        event_ids, 5, 4,
         hosted_events: [],
         joined_events: [2, 4, 6]
      },
