@@ -20,25 +20,28 @@ entities: {
    locations: {
       4: {
        name: "New York",
-       coordinates: coordinates
+       lat: 34.1238919,
+       lng: -120.123980
      },
       6: {
        name: "San Francisco",
-       coordinates: coordinates
+       lat: 14.124108,
+       lng: 123.123
      }
   },
    events: {
       12: {
+        title: "Gathering for the rich and famous",
+        body: "Don't come if your name is Gatsby",
         location_id: 5,
         attendees: [4, 6],        
-        title: "Gathering for the rich and famous",
-        body: "Don't come if your name is Gatsby"
+       
        },
       7: {
+        title: "Welcome one and all",
+        body: "Looking for frappe enthusiasts to join us and our way of life",
         location_id: 2,
         attendees: [1, 2, 4]
-        title: "Welcome one and all",
-        body: "Looking for frappe enthusiasts to join us and our way of life"
        }
    },
    ui: {
