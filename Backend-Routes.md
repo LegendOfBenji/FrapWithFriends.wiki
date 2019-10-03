@@ -13,7 +13,8 @@
 
 ## Events (tenative)
 * **GET** /api/:location_id/events - shows all locations for that event
-* **POST** /api/:location_id/events/:id - Host/join an event
+* **POST** /api/:location_id/events/:id - join an event
+* **POST** /api/:location_id/events/:owner_id host an event
 * **DELETE** /api/:location_id/events/:id - Unhost an event
 * **DELETE** /api/:location_id/events/:id/:user_id - Unjoin an event
  
